@@ -1,0 +1,10 @@
+[
+  {
+    "username": "alice",
+    "password_hash": "$2b$12$...bcrypt-hash..."
+  },
+  {
+    "username": "bob",
+    "password_hash": "$2b$12$...bcrypt-hash..."
+  }
+]
